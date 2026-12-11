@@ -41,10 +41,27 @@ def write_entry(line: str) -> str:
     return path
 
 
+def crisp_notes() -> list[str]:
+    """The three beats that make three ingredients taste expensive.
+
+    1. Dry pan first, butter second — wet gnocchi steam instead of crisp.
+    2. Hands off: the golden crust only forms if nothing moves for
+       three full minutes; peeking early tears it.
+    3. Parmesan off heat, so it melts into the browned butter as a
+       gloss instead of clumping into strings on the hot pan.
+    """
+    return [
+        "dry pan, then butter",
+        "three untouched minutes for the crust",
+        "parmesan off heat for gloss, not clumps",
+    ]
+
+
 def main() -> None:
     line = check_line(LINE)
     path = write_entry(line)
     print(f"{line} ({len(line)} chars) -> {path}")
+    print("trick:", "; ".join(crisp_notes()))
 
 
 if __name__ == "__main__":
